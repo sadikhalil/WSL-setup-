@@ -1,0 +1,37 @@
+windows system for linux  setup guide here 
+step 1
+run powershell as administrator then , 
+ run command
+
+wsl --install
+
+step 2 
+
+ retart your laptop 
+ it will automatically start setting up window will ask you 
+or if not ask then do this 
+step 3 
+run this command in terminal  to 
+check if ubuntu is installed 
+
+wsl --list --verbose 
+
+ if not installed then run powershell as adminitrator again and run command
+wsl --list --verbose
+
+it will start installing ubuntu 
+step 4 
+you will be asked for user name and password enter them for setting up and then , 
+ close the terminal 
+step 5 
+update ubuntu
+ open ubuntu terminal  and run the command 
+
+sudo apt update && sudo apt upgrade -y 
+
+this will  update ubuntu ...
+you can also  check for python version  by running command 
+
+python3 --version pwd
+
+
